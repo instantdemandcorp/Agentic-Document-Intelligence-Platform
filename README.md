@@ -1,7 +1,6 @@
 # Agentic Document Intelligence Platform
 
-[
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=red business documents into actionable structured data using intelligent agents and local LLMs.
+AI Workforce for Document-Heavy Operations
 
 ## Overview
 
